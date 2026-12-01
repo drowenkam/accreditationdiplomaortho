@@ -4,6 +4,10 @@ Panel review edition 2.1 · 1 December 2026
 
 Extract the ZIP and open **index.html** for the English or Traditional Chinese reading room. The English application dossier, completed D2, panel checklist and editable Excel workbook are in **documents/**. The **evidence/** folder contains the individually linked programme extracts and blank College forms.
 
+## Reviewing the application
+
+Start with Requirements. Compare each College clause with the draft evidence and the outstanding action. Choose Comment, enter the reviewer, source and proposed edit, then save on your device. Export the comments to Excel and send them to the coordinator for incorporation into the master tracker.
+
 ## Updating the team
 
 1. Open **documents/tracker.xlsx**. Give each follow-up an owner and date on Actions. Add the evidence reference, reviewer and review date when a decision is closed. Record material changes on Updates. Record substantiated learner hours on Workload.
